@@ -154,12 +154,6 @@
   <data name="LoggingFailedMessage" xml:space="preserve">
     <value>{0}-Exception. Logging failed.\n\n{1}</value>
   </data>
-  <data name="MailAdressInvalidDomain" xml:space="preserve">
-    <value>ungültige Domain. War {0} gemeint?</value>
-  </data>
-  <data name="MailAdressUntrustedTopLevelDomain" xml:space="preserve">
-    <value>nicht vertrauenswürdige Top-Level-Domain</value>
-  </data>
   <data name="MsBuildErrorFormat" xml:space="preserve">
     <value>Error: {0} occurred. {1}</value>
   </data>

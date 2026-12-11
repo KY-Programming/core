@@ -164,24 +164,6 @@ namespace KY.Core.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ungültige Domain. War {0} gemeint?.
-        /// </summary>
-        public static string MailAdressInvalidDomain {
-            get {
-                return ResourceManager.GetString("MailAdressInvalidDomain", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to nicht vertrauenswürdige Top-Level-Domain.
-        /// </summary>
-        public static string MailAdressUntrustedTopLevelDomain {
-            get {
-                return ResourceManager.GetString("MailAdressUntrustedTopLevelDomain", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Error: {0} occurred. {1}.
         /// </summary>
         public static string MsBuildErrorFormat {
